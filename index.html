@@ -1,0 +1,859 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Pasterland — Sweden, the World's Most Tubular Cuisine</title>
+<meta name="description" content="A loving field guide to Sweden's national obsession with squeezing food — bacon cheese, crayfish cheese, smoked cod roe, and other pastes the rest of the world hasn't realised it needs.">
+<meta property="og:title" content="Pasterland — Sweden, the World's Most Tubular Cuisine">
+<meta property="og:description" content="A field guide to Sweden's squeeze-tube empire.">
+<meta property="og:image" content="/favicon.svg">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,700;12..96,800&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,700;9..144,900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#fbf3e1;
+  --cream-2:#f4e6c8;
+  --ink:#161213;
+  --ink-mute:#5a4a3a;
+  --line:#1a1411;
+  --blue:#005bb0;        /* Volvo / flag blue */
+  --blue-deep:#003a7a;
+  --yellow:#ffc619;      /* flag yellow */
+  --yellow-deep:#ffae00;
+  --pink:#ff6fae;        /* shrimp paste pink */
+  --coral:#ff7152;       /* bacon coral */
+  --salmon:#ffa07a;
+  --green:#1c8f5f;       /* dill */
+  --plum:#7b2d6a;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Bricolage Grotesque','Inter',system-ui,sans-serif;
+  background:var(--cream);
+  color:var(--ink);
+  line-height:1.5;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+  font-size:17px;
+}
+img{max-width:100%;display:block}
+a{color:var(--blue);text-decoration:none;border-bottom:1.5px solid currentColor;transition:opacity .15s}
+a:hover{opacity:.7}
+.wrap{max-width:1200px;margin:0 auto;padding:0 max(24px,env(safe-area-inset-left))}
+.mono{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:.85em;letter-spacing:.02em}
+.serif{font-family:'Fraunces',Georgia,serif}
+.eyebrow{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--ink-mute);margin-bottom:18px;display:inline-block;padding:6px 12px;border:1.5px solid var(--ink);border-radius:999px;background:var(--cream)}
+
+/* ============ NAV ============ */
+nav{
+  position:sticky;top:0;z-index:50;
+  background:var(--cream);
+  border-bottom:1.5px solid var(--ink);
+}
+nav .row{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:24px}
+.logo{display:flex;align-items:center;gap:10px;font-family:'Fraunces',serif;font-weight:900;font-size:22px;letter-spacing:-.02em;color:var(--ink);border:none}
+.logo svg{width:32px;height:32px}
+.logo em{font-style:italic;color:var(--coral)}
+.navlinks{display:flex;gap:24px;font-size:14px;letter-spacing:.02em}
+.navlinks a{color:var(--ink);border-bottom:none;text-transform:uppercase;font-weight:500;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.12em}
+.navlinks a:hover{color:var(--coral)}
+@media (max-width:720px){.navlinks{display:none}}
+
+/* ============ HERO ============ */
+.hero{
+  position:relative;
+  padding:80px 0 90px;
+  border-bottom:1.5px solid var(--ink);
+  overflow:hidden;
+  background:
+    radial-gradient(circle at 20% 30%, var(--yellow) 0 6px, transparent 7px) 0 0/48px 48px,
+    radial-gradient(circle at 70% 80%, var(--pink) 0 4px, transparent 5px) 0 0/48px 48px,
+    var(--cream);
+}
+.hero h1{
+  font-family:'Fraunces',serif;
+  font-weight:900;
+  font-size:clamp(56px,11vw,168px);
+  line-height:.86;
+  letter-spacing:-.045em;
+  margin:14px 0 24px;
+}
+.hero h1 .scribble{color:var(--coral);font-style:italic;position:relative;display:inline-block}
+.hero h1 .scribble::after{
+  content:"";position:absolute;left:-2px;right:-4px;bottom:.08em;height:.12em;
+  background:var(--yellow);z-index:-1;border-radius:6px;
+}
+.hero .lede{font-size:clamp(18px,2.2vw,24px);max-width:680px;color:var(--ink);margin-bottom:36px;line-height:1.35}
+.hero .lede em{font-family:'Fraunces',serif;font-style:italic;color:var(--blue)}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.btn{
+  display:inline-flex;align-items:center;gap:10px;
+  padding:14px 22px;
+  border:1.5px solid var(--ink);
+  background:var(--ink);color:var(--cream);
+  font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.12em;text-transform:uppercase;
+  border-radius:999px;cursor:pointer;font-weight:500;
+  transition:transform .15s,background .15s;border-bottom:1.5px solid var(--ink);
+}
+.btn:hover{transform:translate(-2px,-2px);background:var(--coral);color:var(--cream);border-color:var(--coral)}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.ghost:hover{background:var(--yellow);color:var(--ink);border-color:var(--ink)}
+.tube-stack{
+  position:absolute;
+  right:-40px;top:50%;
+  transform:translateY(-50%) rotate(-8deg);
+  display:flex;gap:18px;
+  pointer-events:none;
+  filter:drop-shadow(0 18px 32px rgba(22,18,19,.18));
+}
+.tube-stack .tube{transform-origin:bottom center}
+.tube-stack .tube:nth-child(1){transform:rotate(-3deg) translateY(20px)}
+.tube-stack .tube:nth-child(2){transform:rotate(2deg) translateY(-30px)}
+.tube-stack .tube:nth-child(3){transform:rotate(-5deg) translateY(40px)}
+.tube-stack .tube:nth-child(4){transform:rotate(3deg) translateY(-10px)}
+@media (max-width:1080px){.tube-stack{opacity:.35;right:-200px}}
+@media (max-width:720px){.tube-stack{display:none}}
+
+/* ticker */
+.ticker{
+  background:var(--ink);color:var(--cream);
+  padding:14px 0;
+  border-bottom:1.5px solid var(--ink);
+  overflow:hidden;white-space:nowrap;
+  font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.18em;text-transform:uppercase;
+}
+.ticker .run{display:inline-block;animation:scroll 38s linear infinite}
+.ticker span{margin:0 18px}
+.ticker .dot{color:var(--coral)}
+@keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ============ CATALOG ============ */
+section.composed{padding:90px 0;border-bottom:1.5px solid var(--ink)}
+.section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;margin-bottom:48px;flex-wrap:wrap}
+.section-head h2{
+  font-family:'Fraunces',serif;font-weight:900;
+  font-size:clamp(40px,6.4vw,76px);
+  line-height:.92;letter-spacing:-.035em;
+  max-width:760px;
+}
+.section-head h2 em{color:var(--coral);font-style:italic}
+.section-head p{max-width:380px;color:var(--ink-mute);font-size:16px;line-height:1.55}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:0;border:1.5px solid var(--ink);border-radius:14px;overflow:hidden;background:var(--cream)}
+.card{
+  position:relative;padding:30px 26px 32px;
+  border-right:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink);
+  background:var(--cream);
+  transition:background .18s;
+  min-height:380px;display:flex;flex-direction:column;justify-content:space-between;
+}
+.card:hover{background:var(--cream-2)}
+.card:nth-child(3n){border-right:none}
+.card-tube{height:130px;margin:0 auto 22px;display:flex;align-items:flex-end;justify-content:center}
+.card-tube svg{height:100%}
+.card h3{font-family:'Fraunces',serif;font-weight:700;font-size:26px;letter-spacing:-.02em;margin-bottom:6px;line-height:1.05}
+.card .swe{font-style:italic;color:var(--ink-mute);font-family:'Fraunces',serif;font-size:15px;margin-bottom:10px}
+.card p{font-size:14.5px;line-height:1.55;color:var(--ink)}
+.card .tag{
+  display:inline-block;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.18em;
+  text-transform:uppercase;padding:4px 9px;border-radius:999px;margin-bottom:16px;font-weight:500;
+}
+.tag.fish{background:var(--blue);color:var(--cream)}
+.tag.dairy{background:var(--yellow);color:var(--ink)}
+.tag.meat{background:var(--coral);color:var(--cream)}
+.tag.veg{background:var(--green);color:var(--cream)}
+.tag.experimental{background:var(--plum);color:var(--cream)}
+.card-rating{position:absolute;top:24px;right:24px;font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--ink-mute);letter-spacing:.06em}
+
+@media (max-width:1100px){.card:nth-child(3n){border-right:1.5px solid var(--ink)}.card:nth-child(2n){border-right:none}}
+@media (max-width:640px){.card{border-right:none!important}}
+
+/* ============ ANATOMY ============ */
+.anatomy{background:var(--blue);color:var(--cream);border-bottom:1.5px solid var(--ink)}
+.anatomy .section-head h2,.anatomy .section-head h2 em{color:var(--cream)}
+.anatomy .section-head h2 em{color:var(--yellow)}
+.anatomy .section-head p{color:rgba(251,243,225,.78)}
+.anatomy .eyebrow{color:var(--yellow);border-color:var(--yellow);background:transparent}
+.anatomy-wrap{display:grid;grid-template-columns:minmax(280px,1fr) 1fr;gap:60px;align-items:center}
+@media (max-width:900px){.anatomy-wrap{grid-template-columns:1fr}}
+.anatomy-diagram{position:relative;display:flex;justify-content:center;align-items:center;min-height:520px}
+.anatomy-diagram svg{max-height:520px;width:auto;filter:drop-shadow(0 20px 40px rgba(0,0,0,.3))}
+.anatomy-facts{display:flex;flex-direction:column;gap:22px}
+.fact{display:flex;gap:18px;padding:18px 0;border-top:1.5px solid rgba(251,243,225,.25)}
+.fact:last-child{border-bottom:1.5px solid rgba(251,243,225,.25)}
+.fact .num{font-family:'Fraunces',serif;font-weight:900;font-size:48px;line-height:1;color:var(--yellow);flex-shrink:0;width:60px}
+.fact h4{font-family:'Fraunces',serif;font-weight:700;font-size:20px;margin-bottom:6px;letter-spacing:-.01em}
+.fact p{font-size:14.5px;color:rgba(251,243,225,.85);line-height:1.5}
+
+/* ============ MANIFESTO ============ */
+.manifesto{background:var(--yellow);color:var(--ink)}
+.manifesto-grid{display:grid;grid-template-columns:1fr 1.4fr;gap:64px;align-items:start}
+@media (max-width:860px){.manifesto-grid{grid-template-columns:1fr;gap:32px}}
+.manifesto-grid h2{font-family:'Fraunces',serif;font-weight:900;font-size:clamp(40px,5.6vw,72px);line-height:.92;letter-spacing:-.035em}
+.manifesto-grid h2 em{font-style:italic;color:var(--coral)}
+.manifesto-body{font-size:17px;line-height:1.7}
+.manifesto-body p{margin-bottom:18px}
+.manifesto-body p:first-child::first-letter{
+  font-family:'Fraunces',serif;font-weight:900;
+  font-size:5.4em;float:left;line-height:.78;padding:8px 14px 0 0;color:var(--blue);font-style:italic;
+}
+.manifesto-body strong{background:var(--ink);color:var(--cream);padding:1px 7px;border-radius:4px;font-weight:500}
+
+/* ============ TIMELINE ============ */
+.timeline{background:var(--cream)}
+.timeline-rail{position:relative;display:grid;grid-template-columns:repeat(5,1fr);gap:24px;margin-top:48px}
+@media (max-width:920px){.timeline-rail{grid-template-columns:repeat(2,1fr)}}
+.timeline-rail::before{
+  content:"";position:absolute;left:0;right:0;top:40px;height:3px;background:var(--ink);z-index:0;
+}
+@media (max-width:920px){.timeline-rail::before{display:none}}
+.tl{position:relative;z-index:1;background:var(--cream)}
+.tl .dot{width:24px;height:24px;border-radius:50%;background:var(--coral);border:3px solid var(--ink);margin-bottom:24px;position:relative;z-index:2}
+.tl:nth-child(2) .dot{background:var(--yellow)}
+.tl:nth-child(3) .dot{background:var(--pink)}
+.tl:nth-child(4) .dot{background:var(--green)}
+.tl:nth-child(5) .dot{background:var(--blue)}
+.tl .year{font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.14em;color:var(--ink-mute);margin-bottom:4px}
+.tl h4{font-family:'Fraunces',serif;font-weight:700;font-size:20px;line-height:1.15;margin-bottom:8px}
+.tl p{font-size:14px;line-height:1.5;color:var(--ink-mute)}
+
+/* ============ HOW-TO ============ */
+.howto{background:var(--coral);color:var(--cream);border-bottom:1.5px solid var(--ink)}
+.howto .eyebrow{color:var(--yellow);border-color:var(--yellow);background:transparent}
+.howto .section-head h2,.howto .section-head h2 em{color:var(--cream)}
+.howto .section-head h2 em{color:var(--yellow)}
+.howto .section-head p{color:rgba(251,243,225,.85)}
+.howto-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;margin-top:48px}
+.howto-card{background:var(--cream);color:var(--ink);padding:28px;border-radius:14px;border:1.5px solid var(--ink);box-shadow:5px 5px 0 var(--ink)}
+.howto-card .num{font-family:'JetBrains Mono',monospace;font-size:13px;color:var(--coral);letter-spacing:.14em;margin-bottom:10px}
+.howto-card h4{font-family:'Fraunces',serif;font-weight:700;font-size:22px;margin-bottom:10px;line-height:1.15}
+.howto-card p{font-size:14.5px;line-height:1.55;color:var(--ink)}
+.howto-card .verdict{margin-top:18px;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-mute);padding-top:14px;border-top:1.5px dashed var(--ink-mute)}
+
+/* ============ QUOTE ============ */
+.quote-band{background:var(--ink);color:var(--cream);padding:120px 0;text-align:center;border-bottom:1.5px solid var(--ink)}
+.quote-band blockquote{
+  font-family:'Fraunces',serif;font-style:italic;font-weight:400;
+  font-size:clamp(28px,4.2vw,52px);line-height:1.2;letter-spacing:-.02em;
+  max-width:860px;margin:0 auto;color:var(--cream);
+}
+.quote-band blockquote em{color:var(--yellow);font-weight:500}
+.quote-band cite{display:block;margin-top:32px;font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.18em;text-transform:uppercase;font-style:normal;color:var(--coral)}
+
+/* ============ FAQ ============ */
+.faq-grid{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:32px;border:1.5px solid var(--ink);border-radius:14px;overflow:hidden}
+@media (max-width:780px){.faq-grid{grid-template-columns:1fr}}
+.faq-q{padding:28px 28px;border-right:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink);background:var(--cream)}
+.faq-q:nth-child(2n){border-right:none}
+.faq-q:last-child,.faq-q:nth-last-child(2):not(:nth-child(2n)){border-bottom:none}
+.faq-q h4{font-family:'Fraunces',serif;font-weight:700;font-size:21px;margin-bottom:10px;letter-spacing:-.01em}
+.faq-q p{font-size:14.5px;line-height:1.55;color:var(--ink)}
+.faq-q .qmark{font-family:'Fraunces',serif;font-weight:900;font-style:italic;color:var(--coral);font-size:36px;float:left;margin:-4px 12px 0 0;line-height:.9}
+
+/* ============ FOOTER ============ */
+footer{background:var(--ink);color:var(--cream);padding:80px 0 100px;font-size:14px}
+footer .row{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:48px;margin-bottom:48px}
+@media (max-width:780px){footer .row{grid-template-columns:1fr 1fr}}
+@media (max-width:480px){footer .row{grid-template-columns:1fr}}
+footer h5{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--yellow);margin-bottom:18px}
+footer a{color:var(--cream);border-bottom:1px solid rgba(251,243,225,.25);display:block;padding:4px 0;font-size:14px}
+footer a:hover{color:var(--yellow);border-color:var(--yellow)}
+.foot-logo{font-family:'Fraunces',serif;font-weight:900;font-size:32px;letter-spacing:-.02em;margin-bottom:14px}
+.foot-logo em{color:var(--coral);font-style:italic}
+.foot-tag{color:rgba(251,243,225,.7);max-width:300px;line-height:1.5}
+.foot-bottom{padding-top:32px;border-top:1.5px solid rgba(251,243,225,.18);display:flex;justify-content:space-between;flex-wrap:wrap;gap:18px;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.1em;color:rgba(251,243,225,.55);text-transform:uppercase}
+
+/* genie watermark - already styled inline */
+@media (prefers-reduced-motion: reduce){
+  .ticker .run{animation:none}
+  *{transition:none!important}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap row">
+    <a href="#" class="logo" aria-label="Pasterland — home">
+      <!-- Tube logo -->
+      <svg viewBox="0 0 32 32" aria-hidden="true">
+        <rect x="9" y="4" width="14" height="22" rx="2" fill="#ff7152" stroke="#161213" stroke-width="1.6"/>
+        <rect x="9" y="4" width="14" height="6" fill="#ffc619" stroke="#161213" stroke-width="1.6"/>
+        <path d="M9 26 L13 30 L19 30 L23 26 Z" fill="#161213"/>
+        <rect x="14" y="14" width="4" height="6" fill="#fbf3e1"/>
+      </svg>
+      Paster<em>land</em>
+    </a>
+    <div class="navlinks">
+      <a href="#catalog">Catalog</a>
+      <a href="#anatomy">Anatomy</a>
+      <a href="#manifesto">Why</a>
+      <a href="#timeline">History</a>
+      <a href="#howto">How to Squeeze</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap" style="position:relative;z-index:2">
+    <span class="eyebrow">A field guide · vol. 1 · 2026</span>
+    <h1>Sweden, the<br>world's most<br><span class="scribble">squeezable</span> nation.</h1>
+    <p class="lede">Other countries have <em>cuisine</em>. Sweden has <em>aluminum tubes</em>. Inside each one: a creamy, salty, faintly alarming paste that the Swedes will happily smear on toast at 7&nbsp;a.m. and again at midnight. Here is a loving, slightly suspicious catalog of every paste we could find.</p>
+    <div class="hero-cta">
+      <a class="btn" href="#catalog">Open the cabinet →</a>
+      <a class="btn ghost" href="#manifesto">But why?</a>
+    </div>
+  </div>
+  <!-- Decorative tube stack -->
+  <div class="tube-stack" aria-hidden="true">
+    <!-- tube template -->
+    <svg class="tube" width="100" height="280" viewBox="0 0 100 280">
+      <rect x="14" y="40" width="72" height="200" rx="6" fill="#ffc619" stroke="#161213" stroke-width="2"/>
+      <rect x="14" y="40" width="72" height="34" fill="#005bb0" stroke="#161213" stroke-width="2"/>
+      <rect x="34" y="14" width="32" height="28" rx="3" fill="#fbf3e1" stroke="#161213" stroke-width="2"/>
+      <path d="M14 240 L30 270 L70 270 L86 240 Z" fill="#161213"/>
+      <text x="50" y="170" text-anchor="middle" font-family="Fraunces, serif" font-style="italic" font-weight="700" font-size="20" fill="#161213">Kalles</text>
+    </svg>
+    <svg class="tube" width="100" height="280" viewBox="0 0 100 280">
+      <rect x="14" y="40" width="72" height="200" rx="6" fill="#ff6fae" stroke="#161213" stroke-width="2"/>
+      <rect x="14" y="40" width="72" height="34" fill="#fbf3e1" stroke="#161213" stroke-width="2"/>
+      <rect x="34" y="14" width="32" height="28" rx="3" fill="#ff7152" stroke="#161213" stroke-width="2"/>
+      <path d="M14 240 L30 270 L70 270 L86 240 Z" fill="#161213"/>
+      <text x="50" y="170" text-anchor="middle" font-family="Fraunces, serif" font-weight="700" font-size="20" fill="#fbf3e1">RÄK</text>
+    </svg>
+    <svg class="tube" width="100" height="280" viewBox="0 0 100 280">
+      <rect x="14" y="40" width="72" height="200" rx="6" fill="#ff7152" stroke="#161213" stroke-width="2"/>
+      <rect x="14" y="40" width="72" height="34" fill="#161213" stroke="#161213" stroke-width="2"/>
+      <rect x="34" y="14" width="32" height="28" rx="3" fill="#ffc619" stroke="#161213" stroke-width="2"/>
+      <path d="M14 240 L30 270 L70 270 L86 240 Z" fill="#161213"/>
+      <text x="50" y="170" text-anchor="middle" font-family="Fraunces, serif" font-weight="700" font-size="20" fill="#fbf3e1">BACON</text>
+    </svg>
+    <svg class="tube" width="100" height="280" viewBox="0 0 100 280">
+      <rect x="14" y="40" width="72" height="200" rx="6" fill="#1c8f5f" stroke="#161213" stroke-width="2"/>
+      <rect x="14" y="40" width="72" height="34" fill="#ffc619" stroke="#161213" stroke-width="2"/>
+      <rect x="34" y="14" width="32" height="28" rx="3" fill="#fbf3e1" stroke="#161213" stroke-width="2"/>
+      <path d="M14 240 L30 270 L70 270 L86 240 Z" fill="#161213"/>
+      <text x="50" y="170" text-anchor="middle" font-family="Fraunces, serif" font-weight="700" font-size="18" fill="#fbf3e1">DILL</text>
+    </svg>
+  </div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker" aria-hidden="true">
+  <div class="run">
+    <span>🇸🇪 Bacon Ost</span><span class="dot">•</span>
+    <span>Kalles Kaviar since 1954</span><span class="dot">•</span>
+    <span>Räkost — Shrimp Cheese</span><span class="dot">•</span>
+    <span>Kräftost — Crayfish Cheese</span><span class="dot">•</span>
+    <span>Skinkost — Ham Cheese</span><span class="dot">•</span>
+    <span>Champinjonost — Mushroom Cheese</span><span class="dot">•</span>
+    <span>Leverpastej — Liver Paste</span><span class="dot">•</span>
+    <span>Mesost — Sweet Whey Paste</span><span class="dot">•</span>
+    <span>Anjovis — Anchovy Paste</span><span class="dot">•</span>
+    <span>Senap — Mustard, Squeezed</span><span class="dot">•</span>
+    <span>🇸🇪 Bacon Ost</span><span class="dot">•</span>
+    <span>Kalles Kaviar since 1954</span><span class="dot">•</span>
+    <span>Räkost — Shrimp Cheese</span><span class="dot">•</span>
+    <span>Kräftost — Crayfish Cheese</span><span class="dot">•</span>
+    <span>Skinkost — Ham Cheese</span><span class="dot">•</span>
+    <span>Champinjonost — Mushroom Cheese</span><span class="dot">•</span>
+    <span>Leverpastej — Liver Paste</span><span class="dot">•</span>
+    <span>Mesost — Sweet Whey Paste</span><span class="dot">•</span>
+    <span>Anjovis — Anchovy Paste</span><span class="dot">•</span>
+    <span>Senap — Mustard, Squeezed</span><span class="dot">•</span>
+  </div>
+</div>
+
+<!-- CATALOG -->
+<section class="composed" id="catalog">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">The Catalog · 10 squeezables</span>
+        <h2>Ten tubes every<br>Swedish fridge <em>insists</em> on.</h2>
+      </div>
+      <p>Walk into any ICA, Coop, or Hemköp and the dairy aisle reveals itself: not shelves but <em>colonies</em> of pastel tubes, stacked like ammunition. Here are the heavy hitters.</p>
+    </div>
+
+    <div class="grid">
+
+      <!-- 1. Kalles Kaviar -->
+      <div class="card">
+        <span class="card-rating">N°&nbsp;01</span>
+        <div class="card-tube">
+          <svg viewBox="0 0 100 280" width="60">
+            <rect x="14" y="40" width="72" height="200" rx="6" fill="#ffc619" stroke="#161213" stroke-width="2"/>
+            <rect x="14" y="40" width="72" height="36" fill="#005bb0" stroke="#161213" stroke-width="2"/>
+            <rect x="34" y="14" width="32" height="28" rx="3" fill="#fbf3e1" stroke="#161213" stroke-width="2"/>
+            <path d="M14 240 L30 270 L70 270 L86 240 Z" fill="#161213"/>
+            <text x="50" y="170" text-anchor="middle" font-family="Fraunces, serif" font-style="italic" font-weight="800" font-size="22" fill="#161213">Kalles</text>
+            <circle cx="32" cy="58" r="3" fill="#fbf3e1"/><circle cx="50" cy="58" r="3" fill="#fbf3e1"/><circle cx="68" cy="58" r="3" fill="#fbf3e1"/>
+          </svg>
+        </div>
+        <span class="tag fish">Fish · 1954</span>
+        <h3>Kalles Kaviar</h3>
+        <div class="swe">smoked cod roe paste</div>
+        <p>The blue-and-yellow icon. Salty, sweet, sandy in the mouth, a smiling little blond boy on the label. Eaten on hard bread with egg. The Royal Family allegedly stocks several tubes at a time.</p>
+      </div>
+
+      <!-- 2. Bacon Ost -->
+      <div class="card">
+        <span class="card-rating">N°&nbsp;02</span>
+        <div class="card-tube">
+          <svg viewBox="0 0 100 280" width="60">
+            <rect x="14" y="40" width="72" height="200" rx="6" fill="#ff7152" stroke="#161213" stroke-width="2"/>
+            <rect x="14" y="40" width="72" height="36" fill="#161213" stroke="#161213" stroke-width="2"/>
+            <rect x="34" y="14" width="32" height="28" rx="3" fill="#ffc619" stroke="#161213" stroke-width="2"/>
+            <path d="M14 240 L30 270 L70 270 L86 240 Z" fill="#161213"/>
+            <text x="50" y="170" text-anchor="middle" font-family="Fraunces, serif" font-weight="800" font-size="20" fill="#fbf3e1">BACON</text>
+            <text x="50" y="194" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" fill="#fbf3e1">OST</text>
+          </svg>
+        </div>
+        <span class="tag dairy">Cheese · Bacon</span>
+        <h3>Bacon Ost</h3>
+        <div class="swe">bacon cheese paste</div>
+        <p>The Swede looked at bacon and said: this would be better if I could pipe it. Smoky, salty, the colour of a Crayola sunset. Surprise weapon for pasta sauces. Causes confusion in Americans.</p>
+      </div>
+
+      <!-- 3. Räkost -->
+      <div class="card">
+        <span class="card-rating">N°&nbsp;03</span>
+        <div class="card-tube">
+          <svg viewBox="0 0 100 280" width="60">
+            <rect x="14" y="40" width="72" height="200" rx="6" fill="#ff6fae" stroke="#161213" stroke-width="2"/>
+            <rect x="14" y="40" width="72" height="36" fill="#fbf3e1" stroke="#161213" stroke-width="2"/>
+            <rect x="34" y="14" width="32" height="28" rx="3" fill="#ff7152" stroke="#161213" stroke-width="2"/>
+            <path d="M14 240 L30 270 L70 270 L86 240 Z" fill="#161213"/>
+            <text x="50" y="170" text-anchor="middle" font-family="Fraunces, serif" font-weight="800" font-size="22" fill="#fbf3e1">RÄK</text>
+            <text x="50" y="194" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" fill="#fbf3e1">OST</text>
+          </svg>
+        </div>
+        <span class="tag dairy">Cheese · Shrimp</span>
+        <h3>Räkost</h3>
+        <div class="swe">shrimp cheese paste</div>
+        <p>Cream cheese plus tiny pink shrimp, blended into a salty rose-coloured haze. Eat it on a boiled egg. Eat it on a cracker. Eat it directly from the tube while staring out at the Baltic.</p>
+      </div>
+
+      <!-- 4. Kräftost -->
+      <div class="card">
+        <span class="card-rating">N°&nbsp;04</span>
+        <div class="card-tube">
+          <svg viewBox="0 0 100 280" width="60">
+            <rect x="14" y="40" width="72" height="200" rx="6" fill="#ffa07a" stroke="#161213" stroke-width="2"/>
+            <rect x="14" y="40" width="72" height="36" fill="#005bb0" stroke="#161213" stroke-width="2"/>
+            <rect x="34" y="14" width="32" height="28" rx="3" fill="#ffc619" stroke="#161213" stroke-width="2"/>
+            <path d="M14 240 L30 270 L70 270 L86 240 Z" fill="#161213"/>
+            <text x="50" y="170" text-anchor="middle" font-family="Fraunces, serif" font-weight="800" font-size="20" fill="#161213">KRÄFT</text>
+            <text x="50" y="194" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" fill="#161213">OST</text>
+          </svg>
+        </div>
+        <span class="tag dairy">Cheese · Crayfish</span>
+        <h3>Kräftost</h3>
+        <div class="swe">crayfish cheese paste</div>
+        <p>August arrives, lanterns go up, the kräftskiva begins, and somewhere a tube of crayfish cheese gets uncapped. Briny, slightly sweet, a deep nostalgia compressed into 175 grams of foil.</p>
+      </div>
+
+      <!-- 5. Skinkost -->
+      <div class="card">
+        <span class="card-rating">N°&nbsp;05</span>
+        <div class="card-tube">
+          <svg viewBox="0 0 100 280" width="60">
+            <rect x="14" y="40" width="72" height="200" rx="6" fill="#f4c2c2" stroke="#161213" stroke-width="2"/>
+            <rect x="14" y="40" width="72" height="36" fill="#7b2d6a" stroke="#161213" stroke-width="2"/>
+            <rect x="34" y="14" width="32" height="28" rx="3" fill="#fbf3e1" stroke="#161213" stroke-width="2"/>
+            <path d="M14 240 L30 270 L70 270 L86 240 Z" fill="#161213"/>
+            <text x="50" y="170" text-anchor="middle" font-family="Fraunces, serif" font-weight="800" font-size="20" fill="#161213">SKINK</text>
+            <text x="50" y="194" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" fill="#161213">OST</text>
+          </svg>
+        </div>
+        <span class="tag meat">Cheese · Ham</span>
+        <h3>Skinkost</h3>
+        <div class="swe">ham cheese paste</div>
+        <p>Ham, but make it spreadable. The breakfast workhorse: kids on the way to skola, a parent piping it directly onto a slice of Pågen toast while the coffee bubbles.</p>
+      </div>
+
+      <!-- 6. Champinjonost -->
+      <div class="card">
+        <span class="card-rating">N°&nbsp;06</span>
+        <div class="card-tube">
+          <svg viewBox="0 0 100 280" width="60">
+            <rect x="14" y="40" width="72" height="200" rx="6" fill="#d4b896" stroke="#161213" stroke-width="2"/>
+            <rect x="14" y="40" width="72" height="36" fill="#1c8f5f" stroke="#161213" stroke-width="2"/>
+            <rect x="34" y="14" width="32" height="28" rx="3" fill="#fbf3e1" stroke="#161213" stroke-width="2"/>
+            <path d="M14 240 L30 270 L70 270 L86 240 Z" fill="#161213"/>
+            <text x="50" y="170" text-anchor="middle" font-family="Fraunces, serif" font-weight="800" font-size="16" fill="#161213">CHAMP</text>
+            <text x="50" y="190" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" fill="#161213">OST</text>
+          </svg>
+        </div>
+        <span class="tag veg">Cheese · Mushroom</span>
+        <h3>Champinjonost</h3>
+        <div class="swe">mushroom cheese paste</div>
+        <p>For when you wandered into the forest in October, came home with a basket of <em>kantareller</em>, and thought: yes, but in a tube. A surprisingly sophisticated, woodsy, beige situation.</p>
+      </div>
+
+      <!-- 7. Mesost -->
+      <div class="card">
+        <span class="card-rating">N°&nbsp;07</span>
+        <div class="card-tube">
+          <svg viewBox="0 0 100 280" width="60">
+            <rect x="14" y="40" width="72" height="200" rx="6" fill="#c8895f" stroke="#161213" stroke-width="2"/>
+            <rect x="14" y="40" width="72" height="36" fill="#fbf3e1" stroke="#161213" stroke-width="2"/>
+            <rect x="34" y="14" width="32" height="28" rx="3" fill="#ff7152" stroke="#161213" stroke-width="2"/>
+            <path d="M14 240 L30 270 L70 270 L86 240 Z" fill="#161213"/>
+            <text x="50" y="170" text-anchor="middle" font-family="Fraunces, serif" font-style="italic" font-weight="800" font-size="22" fill="#fbf3e1">Mesost</text>
+          </svg>
+        </div>
+        <span class="tag dairy">Whey · Sweet</span>
+        <h3>Mesost</h3>
+        <div class="swe">sweet whey cheese paste</div>
+        <p>Caramel-coloured, slightly sweet, made by boiling the whey until the milk sugars turn to fudge. Pipe it on knäckebröd. Sweden's answer to "what if cheese were also dessert."</p>
+      </div>
+
+      <!-- 8. Leverpastej -->
+      <div class="card">
+        <span class="card-rating">N°&nbsp;08</span>
+        <div class="card-tube">
+          <svg viewBox="0 0 100 280" width="60">
+            <rect x="14" y="40" width="72" height="200" rx="6" fill="#a3543d" stroke="#161213" stroke-width="2"/>
+            <rect x="14" y="40" width="72" height="36" fill="#ffc619" stroke="#161213" stroke-width="2"/>
+            <rect x="34" y="14" width="32" height="28" rx="3" fill="#fbf3e1" stroke="#161213" stroke-width="2"/>
+            <path d="M14 240 L30 270 L70 270 L86 240 Z" fill="#161213"/>
+            <text x="50" y="170" text-anchor="middle" font-family="Fraunces, serif" font-weight="800" font-size="16" fill="#fbf3e1">LEVER</text>
+            <text x="50" y="190" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" fill="#fbf3e1">PASTEJ</text>
+          </svg>
+        </div>
+        <span class="tag meat">Liver · 1899</span>
+        <h3>Leverpastej</h3>
+        <div class="swe">liver paste</div>
+        <p>Smooth, rich, slightly haunting. Hot from the oven on a fika sandwich with pickled gherkins and a thin shave of red beet. The grown-up tube, the one nobody admits to loving.</p>
+      </div>
+
+      <!-- 9. Anjovis -->
+      <div class="card">
+        <span class="card-rating">N°&nbsp;09</span>
+        <div class="card-tube">
+          <svg viewBox="0 0 100 280" width="60">
+            <rect x="14" y="40" width="72" height="200" rx="6" fill="#5a4a3a" stroke="#161213" stroke-width="2"/>
+            <rect x="14" y="40" width="72" height="36" fill="#ff6fae" stroke="#161213" stroke-width="2"/>
+            <rect x="34" y="14" width="32" height="28" rx="3" fill="#fbf3e1" stroke="#161213" stroke-width="2"/>
+            <path d="M14 240 L30 270 L70 270 L86 240 Z" fill="#161213"/>
+            <text x="50" y="170" text-anchor="middle" font-family="Fraunces, serif" font-weight="800" font-size="16" fill="#fbf3e1">ANJOVIS</text>
+          </svg>
+        </div>
+        <span class="tag fish">Fish · Sprat</span>
+        <h3>Anjovis</h3>
+        <div class="swe">sweet-spiced sprat paste</div>
+        <p>Not anchovy. Plot twist: Swedish "anjovis" is actually a sweet-cured sprat (the Brits would call it a brisling), packed with cinnamon, clove, sandalwood. Essential for Jansson's Temptation.</p>
+      </div>
+
+      <!-- 10. Pyttipanna Special / experimental -->
+      <div class="card">
+        <span class="card-rating">N°&nbsp;10</span>
+        <div class="card-tube">
+          <svg viewBox="0 0 100 280" width="60">
+            <rect x="14" y="40" width="72" height="200" rx="6" fill="#7b2d6a" stroke="#161213" stroke-width="2"/>
+            <rect x="14" y="40" width="72" height="36" fill="#ffc619" stroke="#161213" stroke-width="2"/>
+            <rect x="34" y="14" width="32" height="28" rx="3" fill="#ff6fae" stroke="#161213" stroke-width="2"/>
+            <path d="M14 240 L30 270 L70 270 L86 240 Z" fill="#161213"/>
+            <text x="50" y="170" text-anchor="middle" font-family="Fraunces, serif" font-weight="800" font-size="16" fill="#fbf3e1">RÖD</text>
+            <text x="50" y="190" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" fill="#fbf3e1">KAVIAR</text>
+          </svg>
+        </div>
+        <span class="tag experimental">Bonus · Red</span>
+        <h3>Röd Kaviar</h3>
+        <div class="swe">smörgåskaviar, &ldquo;sandwich caviar&rdquo;</div>
+        <p>Kalles' more punk cousin — dyed-red roe paste with a tomato-y, slightly sweeter profile. The flag on the tube wears a different hat but the philosophy remains: <em>fish, squeezed.</em></p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ANATOMY -->
+<section class="composed anatomy" id="anatomy">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">Anatomy · Form follows squeeze</span>
+        <h2>The tube is the<br><em>truth.</em></h2>
+      </div>
+      <p>A study of why the Swedish food tube is a small masterpiece of industrial design — and why every other country eventually buys one.</p>
+    </div>
+
+    <div class="anatomy-wrap">
+      <div class="anatomy-diagram">
+        <svg viewBox="0 0 360 540" aria-label="Diagram of a Swedish food tube">
+          <!-- main body -->
+          <rect x="100" y="80" width="160" height="380" rx="10" fill="#ffc619" stroke="#fbf3e1" stroke-width="3"/>
+          <!-- label panel -->
+          <rect x="100" y="80" width="160" height="80" fill="#005bb0" stroke="#fbf3e1" stroke-width="3"/>
+          <!-- cap -->
+          <rect x="148" y="40" width="64" height="48" rx="6" fill="#ff7152" stroke="#fbf3e1" stroke-width="3"/>
+          <rect x="158" y="34" width="44" height="8" fill="#ff7152" stroke="#fbf3e1" stroke-width="3"/>
+          <!-- seal at bottom -->
+          <path d="M100 460 L130 510 L230 510 L260 460 Z" fill="#fbf3e1" stroke="#fbf3e1" stroke-width="3"/>
+          <path d="M120 482 L240 482" stroke="#005bb0" stroke-width="3"/>
+          <!-- mascot blob -->
+          <circle cx="180" cy="240" r="36" fill="#fbf3e1"/>
+          <circle cx="168" cy="232" r="4" fill="#161213"/>
+          <circle cx="192" cy="232" r="4" fill="#161213"/>
+          <path d="M168 252 Q180 264 192 252" stroke="#161213" stroke-width="3" fill="none" stroke-linecap="round"/>
+          <text x="180" y="120" text-anchor="middle" font-family="Fraunces, serif" font-style="italic" font-weight="900" font-size="34" fill="#fbf3e1">Paster</text>
+          <!-- annotations -->
+          <line x1="200" y1="62" x2="320" y2="40" stroke="#fbf3e1" stroke-width="1.5"/>
+          <circle cx="320" cy="40" r="5" fill="#ffc619" stroke="#fbf3e1" stroke-width="1.5"/>
+          <text x="332" y="42" font-family="JetBrains Mono, monospace" font-size="11" fill="#fbf3e1">A. PRESSURE CAP</text>
+          <text x="332" y="56" font-family="JetBrains Mono, monospace" font-size="10" fill="#fbf3e1" opacity=".7">child-resistant since '83</text>
+
+          <line x1="260" y1="120" x2="340" y2="160" stroke="#fbf3e1" stroke-width="1.5"/>
+          <circle cx="340" cy="160" r="5" fill="#ffc619" stroke="#fbf3e1" stroke-width="1.5"/>
+          <text x="352" y="162" font-family="JetBrains Mono, monospace" font-size="11" fill="#fbf3e1">B. MASCOT</text>
+          <text x="352" y="176" font-family="JetBrains Mono, monospace" font-size="10" fill="#fbf3e1" opacity=".7">trust requires a face</text>
+
+          <line x1="100" y1="240" x2="20" y2="240" stroke="#fbf3e1" stroke-width="1.5"/>
+          <circle cx="20" cy="240" r="5" fill="#ffc619" stroke="#fbf3e1" stroke-width="1.5"/>
+          <text x="10" y="226" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="11" fill="#fbf3e1" x="80">C. ALUMINIUM BODY</text>
+          <text x="80" y="240" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="10" fill="#fbf3e1" opacity=".7">collapses as you use it</text>
+          <text x="80" y="254" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="10" fill="#fbf3e1" opacity=".7">— no oxidation, no waste</text>
+
+          <line x1="180" y1="490" x2="180" y2="530" stroke="#fbf3e1" stroke-width="1.5"/>
+          <circle cx="180" cy="530" r="5" fill="#ffc619" stroke="#fbf3e1" stroke-width="1.5"/>
+          <text x="180" y="545" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#fbf3e1">D. CRIMPED SEAL</text>
+        </svg>
+      </div>
+
+      <div class="anatomy-facts">
+        <div class="fact">
+          <div class="num">1.</div>
+          <div>
+            <h4>Invented for paint, perfected for paste.</h4>
+            <p>The collapsible metal tube was invented in 1841 by an American painter for oils. Sweden looked at it, said "tack," and started piping food into it within decades.</p>
+          </div>
+        </div>
+        <div class="fact">
+          <div class="num">2.</div>
+          <div>
+            <h4>One squeeze. Never a knife.</h4>
+            <p>Spreadable. Portionable. Doesn't dry out at the edges. No cross-contamination from a buttery knife. The Swede solved breakfast hygiene before "wellness" was a word.</p>
+          </div>
+        </div>
+        <div class="fact">
+          <div class="num">3.</div>
+          <div>
+            <h4>The fridge door becomes a paint set.</h4>
+            <p>Stack five tubes in the door and you have a complete sandwich-building palette: smoky, salty, fishy, herbal, sweet. The Swedish breakfast is a small still-life every morning.</p>
+          </div>
+        </div>
+        <div class="fact">
+          <div class="num">4.</div>
+          <div>
+            <h4>Astronauts eat from tubes. So do Swedes.</h4>
+            <p>This is, in many ways, a nation already prepared for space. Sven Lindblad just hasn't told you yet.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MANIFESTO -->
+<section class="composed manifesto" id="manifesto">
+  <div class="wrap">
+    <div class="manifesto-grid">
+      <div>
+        <span class="eyebrow">The Manifesto</span>
+        <h2>Why squeeze<br>everything? <em>Because we can.</em></h2>
+      </div>
+      <div class="manifesto-body">
+        <p>Other countries fight wars over their food. Italy will not stand for pineapple on a pizza. France has laws about cheese aging. Sweden, meanwhile, took its national cuisine, blended it on high for ninety seconds, decanted it into a small foil canister, and handed it to a child for breakfast.</p>
+        <p>And the child <strong>loved it</strong>. And so did the grandmother. And so did the king. And the design intern at IKEA. And a guy in Linköping who only eats it directly from the tube in the dark at 2 a.m.</p>
+        <p>This is a country that decided <em>presentation</em> is overrated and <em>logistics</em> are everything. A country where dinner can be ten things on knäckebröd and each thing came out of a different coloured tube and the whole meal took ninety seconds to assemble.</p>
+        <p>The bacon cheese paste? The crayfish cheese paste? The smoked cod roe with a smiling boy on the label? These are not jokes. These are <strong>infrastructure</strong>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- QUOTE -->
+<section class="quote-band">
+  <div class="wrap">
+    <blockquote>
+      "We do not have a problem with bacon.<br>The rest of you have a problem<br>with <em>aluminum tubes.</em>"
+    </blockquote>
+    <cite>— attributed to every Swede, ever</cite>
+  </div>
+</section>
+
+<!-- TIMELINE -->
+<section class="composed timeline" id="timeline">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">A History · Compressed</span>
+        <h2>One hundred and<br>seventy years of <em>squeezing.</em></h2>
+      </div>
+      <p>From a painter's tube in New York to a child's lunchbox in Göteborg — the genealogy of the Swedish paste pantry.</p>
+    </div>
+
+    <div class="timeline-rail">
+      <div class="tl">
+        <div class="dot"></div>
+        <div class="year">1841 · USA</div>
+        <h4>The tube is born</h4>
+        <p>John Goffe Rand patents the collapsible metal paint tube. Painters everywhere weep. Sweden takes note.</p>
+      </div>
+      <div class="tl">
+        <div class="dot"></div>
+        <div class="year">1899 · Stockholm</div>
+        <h4>Felix begins</h4>
+        <p>Industrial liver paste production scales up. Leverpastej becomes a national breakfast staple before the century turns.</p>
+      </div>
+      <div class="tl">
+        <div class="dot"></div>
+        <div class="year">1954 · Göteborg</div>
+        <h4>Kalles enters</h4>
+        <p>Abba Seafood launches Kalles Kaviar. The little blond boy on the label is named after the founder's son. He is now nearly 80.</p>
+      </div>
+      <div class="tl">
+        <div class="dot"></div>
+        <div class="year">1960s · Nationwide</div>
+        <h4>Ost in a tube</h4>
+        <p>Kavli and Wernerssons industrialise the soft cheese tube. Shrimp, ham, mushroom, bacon — every flavour gets its own colour.</p>
+      </div>
+      <div class="tl">
+        <div class="dot"></div>
+        <div class="year">2026 · The World</div>
+        <h4>America notices</h4>
+        <p>A foreigner sees bacon cheese paste on TikTok, refuses to believe it's real, then buys five tubes the next time they're at IKEA.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW-TO -->
+<section class="composed howto" id="howto">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">A Beginner's Guide</span>
+        <h2>How to squeeze<br>like a <em>local.</em></h2>
+      </div>
+      <p>Four exercises for the foreign palate. None require a knife. Most can be performed standing in the kitchen, eyes half-closed, before coffee.</p>
+    </div>
+
+    <div class="howto-grid">
+      <div class="howto-card">
+        <div class="num">EXERCISE 01</div>
+        <h4>The Kalles morning</h4>
+        <p>Toast a slice of dark rye. Butter it. Pipe a thick zig-zag of Kalles Kaviar from cap to bottom. Slice a hard-boiled egg over the top. Eat standing at the counter. Speak to no one.</p>
+        <div class="verdict">Difficulty: 1/5 · Confusion: 4/5</div>
+      </div>
+      <div class="howto-card">
+        <div class="num">EXERCISE 02</div>
+        <h4>Bacon cheese pasta</h4>
+        <p>Boil pasta. Drain. Squeeze a generous loop of bacon ost straight into the hot pot. Add a splash of pasta water and a crack of pepper. Stir until creamy. Pretend this is a recipe from Tuscany.</p>
+        <div class="verdict">Difficulty: 1/5 · Italian rage: 5/5</div>
+      </div>
+      <div class="howto-card">
+        <div class="num">EXERCISE 03</div>
+        <h4>Räkost ritual</h4>
+        <p>Halve a hard-boiled egg lengthwise. Pipe a fat rosette of shrimp cheese on each half. Top with a single sprig of dill. Place on knäckebröd. This is a complete sandwich, and you are now Swedish.</p>
+        <div class="verdict">Difficulty: 2/5 · Aesthetics: 5/5</div>
+      </div>
+      <div class="howto-card">
+        <div class="num">EXERCISE 04</div>
+        <h4>Mesost surprise</h4>
+        <p>Slice an apple. Pipe a thin ribbon of mesost across each slice. Watch your dinner guests recoil, then take a polite bite, then ask if they can have another.</p>
+        <div class="verdict">Difficulty: 2/5 · Conversion rate: 80%</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="composed" style="background:var(--cream-2)">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">FAQ · The questions every foreigner asks</span>
+        <h2>Wait, <em>what?</em></h2>
+      </div>
+    </div>
+    <div class="faq-grid">
+      <div class="faq-q">
+        <h4><span class="qmark">?</span>Is bacon cheese paste actually good?</h4>
+        <p>Yes. Annoyingly so. It is smoky and salty and creamy and it cooks down into a pasta sauce in under a minute. The packaging is silly. The product is correct.</p>
+      </div>
+      <div class="faq-q">
+        <h4><span class="qmark">?</span>Why are so many of them pink?</h4>
+        <p>Shrimp, crayfish, ham, beet, roe, paprika — when in doubt, the Swede defaults to pink. The shelf in any ICA reads like a Wes Anderson colour grade.</p>
+      </div>
+      <div class="faq-q">
+        <h4><span class="qmark">?</span>Are these the same Swedes who invented IKEA?</h4>
+        <p>Yes. A nation that flat-packs its furniture is going to flat-pack its dinner. Vertical integration is a state religion.</p>
+      </div>
+      <div class="faq-q">
+        <h4><span class="qmark">?</span>Why is "caviar" not actually caviar?</h4>
+        <p>"Kaviar" in Sweden is smoked cod roe, not sturgeon. The marketing department of 1954 decided this and nobody has corrected them since. The boy on the label has aged better than the discourse.</p>
+      </div>
+      <div class="faq-q">
+        <h4><span class="qmark">?</span>Where can I buy these in the US?</h4>
+        <p>The IKEA grocery aisle, the Swedish import shops in Minneapolis &amp; Chicago, and one suspiciously well-stocked deli in Brooklyn that nobody talks about.</p>
+      </div>
+      <div class="faq-q">
+        <h4><span class="qmark">?</span>What happens if I try to bring them home?</h4>
+        <p>The TSA may have questions. The trick is to act extremely calm and say, evenly, "It is cheese." Eye contact is your friend.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="row">
+      <div>
+        <div class="foot-logo">Paster<em>land</em></div>
+        <p class="foot-tag">An affectionate, unofficial, deeply suspicious field guide to Sweden's national habit of putting food in tubes.</p>
+      </div>
+      <div>
+        <h5>The Tubes</h5>
+        <a href="#catalog">Kalles Kaviar</a>
+        <a href="#catalog">Bacon Ost</a>
+        <a href="#catalog">Räkost</a>
+        <a href="#catalog">Kräftost</a>
+        <a href="#catalog">Mesost</a>
+      </div>
+      <div>
+        <h5>The Lore</h5>
+        <a href="#anatomy">Anatomy of a tube</a>
+        <a href="#manifesto">Why we squeeze</a>
+        <a href="#timeline">A history</a>
+        <a href="#howto">How to use</a>
+      </div>
+      <div>
+        <h5>Sources</h5>
+        <a href="https://en.wikipedia.org/wiki/Kalles_kaviar" target="_blank" rel="noopener">Kalles Kaviar →</a>
+        <a href="https://en.wikipedia.org/wiki/Mes%C3%B6st" target="_blank" rel="noopener">Mesost →</a>
+        <a href="https://en.wikipedia.org/wiki/Leverpastej" target="_blank" rel="noopener">Leverpastej →</a>
+        <a href="https://en.wikipedia.org/wiki/Kavli_(company)" target="_blank" rel="noopener">Kavli &amp; Co →</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>Made for @marmo · 2026 · No tubes were harmed</span>
+      <span>Not affiliated with Sweden, Abba, IKEA, or Kalles.</span>
+    </div>
+  </div>
+</footer>
+
+<a href="https://jelly-claw.com" target="_blank" rel="noopener" style="position:fixed;bottom:14px;right:14px;display:inline-flex;align-items:center;gap:6px;padding:6px 12px 6px 8px;background:rgba(19,19,19,.8);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.12);border-radius:999px;color:#cfcabb;font:11px/1 'Inter',sans-serif;letter-spacing:.16em;text-decoration:none;text-transform:uppercase;z-index:9999">
+  <img src="/favicon.svg" width="20" height="20" alt=""><span>genie</span>
+</a>
+
+</body>
+</html>
